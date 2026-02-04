@@ -7,7 +7,7 @@ Erstelle ein Clan, lade Freunde ein, verbünde dich mit anderen Clans oder bekri
 
 | Befehl | Beschreibung |
 | :--- | :--- |
-| `/clan create <Tag> <Name>` | Gründet einen neuen Clan. |
+| `/clan create <ClanTag> <Name>` | Gründet einen neuen Clan. |
 | `/clan invite <Spieler>` | Lädt ein neues Mitglied ein. |
 | `/clan rank` | Erstellt und verwaltet Ränge sowie Permissions innerhalb des Clans. |
 | `/clan bb <Nachricht>` | Schreibt eine Nachricht an das Clan-Bulletin-Board. |
@@ -16,3 +16,5 @@ Erstelle ein Clan, lade Freunde ein, verbünde dich mit anderen Clans oder bekri
 | `/clan resign` | Verlässt den aktuellen Clan (erfordert Bestätigung). |
 
 ****
+
+
